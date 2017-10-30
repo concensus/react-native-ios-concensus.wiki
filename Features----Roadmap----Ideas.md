@@ -21,6 +21,11 @@ One thing I realized (and this is a philosophical decentralized debate), the Pol
             * Passes account info as param
         * Comment
             * Passes account info as param
+    * Stage
+        * Uport to manage identity
+        * Configure auth flow
+            * Expo Linking Scheme?
+        * Set active account after Uport auth flow
 * Poll
     * Dev
         * Create Poll
@@ -40,9 +45,4 @@ One thing I realized (and this is a philosophical decentralized debate), the Pol
             * Participants
                 * Await updated poll
                 * Upon poll updated, push to Poll Screen again.
-
-* Uport
-    * Stage
-        * Configure auth flow
-            * Expo Linking Scheme?
-        * Set active account after Uport auth flow
+    
